@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.EcoHabits" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/eco_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="Theme.EcoHabits.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/eco_green</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_leaf</item>
+        <item name="postSplashScreenTheme">@style/Theme.EcoHabits</item>
+    </style>
+
+</resources>

@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EcoHabits</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_discover">Discover</string>
+    <string name="nav_stats">Stats</string>
+    <string name="nav_profile">Profile</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="undo">Undo</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+
+    <!-- Shared units -->
+    <plurals name="day_count">
+        <item quantity="one">%1$d day</item>
+        <item quantity="other">%1$d days</item>
+    </plurals>
+    <plurals name="point_count">
+        <item quantity="one">%1$d point</item>
+        <item quantity="other">%1$d points</item>
+    </plurals>
+    <string name="co2_per_day">%1$s kg CO₂ per day</string>
+    <string name="co2_saved">%1$s kg CO₂ saved</string>
+    <string name="points_short">%1$d pts</string>
+    <string name="catalog_available_label">available</string>
+    <string name="catalog_active_label">active</string>
+
+    <!-- Status -->
+    <string name="status_available">Available</string>
+    <string name="status_active">In progress</string>
+    <string name="status_completed">Completed</string>
+
+    <!-- Home -->
+    <string name="greeting_morning">Good morning</string>
+    <string name="greeting_afternoon">Good afternoon</string>
+    <string name="greeting_evening">Good evening</string>
+    <string name="home_greeting">%1$s, %2$s</string>
+    <string name="home_subtitle">Ready for one more green habit?</string>
+    <string name="home_points">Points</string>
+    <string name="home_co2">CO₂ saved</string>
+    <string name="home_streak">Day streak</string>
+    <string name="home_in_progress">In progress</string>
+    <string name="home_completed">Completed</string>
+    <string name="home_completed_empty">Your finished challenges will appear here.</string>
+    <string name="home_no_active_title">No challenge running</string>
+    <string name="home_no_active_body">Pick a habit and start building your streak today.</string>
+    <string name="home_browse">Browse challenges</string>
+    <string name="home_discover_title">Looking for something new?</string>
+    <string name="home_discover_body">Explore habits for mobility, energy, consumption and nutrition.</string>
+    <string name="home_discover_action">Discover challenges</string>
+    <string name="home_removed">Removed from Home</string>
+    <string name="home_hidden_hint">Challenges hidden from Home can be restored in Profile.</string>
+    <string name="contents_desc_hide">Remove from Home</string>
+
+    <!-- Discover / catalogue -->
+    <string name="catalog_title">Discover</string>
+    <string name="catalog_subtitle">Choose a category and start a habit that fits your life.</string>
+    <string name="catalog_create_custom">Create your own</string>
+    <string name="catalog_categories">Categories</string>
+    <plurals name="catalog_done_of">
+        <item quantity="one">%1$d of %2$d done</item>
+        <item quantity="other">%1$d of %2$d done</item>
+    </plurals>
+    <string name="category_mobility">Mobility</string>
+    <string name="category_energy">Energy</string>
+    <string name="category_consumption">Consumption</string>
+    <string name="category_nutrition">Nutrition</string>
+    <string name="category_mobility_description">Walk, cycle or take public transport to cut emissions and stay active.</string>
+    <string name="category_energy_description">Use less electricity and heat with small changes that add up quickly.</string>
+    <string name="category_consumption_description">Buy regional, avoid single-use plastic and give things a second life.</string>
+    <string name="category_nutrition_description">Eat more plants, choose seasonal food and waste less.</string>
+    <string name="category_challenges">Challenges</string>
+    <string name="category_empty">No challenges in this category yet.</string>
+    <string name="category_co2_potential">Up to %1$s kg CO₂ per day</string>
+
+    <!-- Challenge detail -->
+    <string name="challenge_duration_title">How long do you want to commit?</string>
+    <string name="challenge_duration_body">Shorter challenges are a great start. Longer ones build stronger habits.</string>
+    <string name="duration_quick">Quick start</string>
+    <string name="duration_week">One week</string>
+    <string name="duration_two_weeks">Two weeks</string>
+    <string name="duration_month">One month</string>
+    <string name="impact_title">Your impact</string>
+    <plurals name="impact_body">
+        <item quantity="one">About %1$s kg CO₂ over %2$d day.</item>
+        <item quantity="other">About %1$s kg CO₂ over %2$d days.</item>
+    </plurals>
+    <string name="impact_car">Roughly %1$d km of driving.</string>
+    <string name="impact_per_day">%1$s kg CO₂ per day</string>
+    <string name="start_challenge">Start challenge</string>
+    <string name="open_progress">Open progress</string>
+    <string name="start_again">Start again</string>
+    <string name="challenge_active_title">Challenge in progress</string>
+    <string name="challenge_active_body">You are on day %1$d of %2$d. Keep going!</string>
+    <string name="challenge_completed_title">Challenge completed</string>
+    <string name="challenge_completed_body">You saved about %1$s kg CO₂ with this challenge.</string>
+    <string name="restart_confirm_title">Start this challenge again?</string>
+    <string name="restart_confirm_body">This clears the day history for this challenge and starts a new run.</string>
+    <string name="challenge_not_found">This challenge could not be loaded.</string>
+    <string name="challenge_start_failed">The challenge could not be started. Please try again.</string>
+
+    <!-- Progress -->
+    <string name="progress_day_of">Day %1$d of %2$d</string>
+    <string name="progress_started_on">Started %1$s</string>
+    <string name="progress_completed">Completed</string>
+    <string name="progress_missed">Missed</string>
+    <string name="progress_open">Open</string>
+    <string name="progress_tip">Tap any day up to today to mark it complete. Past days without a check count as missed.</string>
+    <string name="abandon_title">Abandon this challenge?</string>
+    <string name="abandon_body">Your progress for this challenge will be deleted. This cannot be undone.</string>
+    <string name="abandon_confirm">Abandon challenge</string>
+    <string name="completion_title">Challenge complete!</string>
+    <string name="completion_body">You finished “%1$s” and saved about %2$s kg CO₂.</string>
+    <plurals name="completion_points">
+        <item quantity="one">+%1$d point</item>
+        <item quantity="other">+%1$d points</item>
+    </plurals>
+    <string name="completion_confirm">Back to Home</string>
+    <string name="day_marked">Day marked complete</string>
+    <string name="day_unmarked">Day unmarked</string>
+    <string name="month_previous">Previous month</string>
+    <string name="month_next">Next month</string>
+    <string name="weekday_monday">Mo</string>
+    <string name="weekday_tuesday">Tu</string>
+    <string name="weekday_wednesday">We</string>
+    <string name="weekday_thursday">Th</string>
+    <string name="weekday_friday">Fr</string>
+    <string name="weekday_saturday">Sa</string>
+    <string name="weekday_sunday">Su</string>
+
+    <!-- Statistics -->
+    <string name="stats_title">Statistics</string>
+    <string name="stats_subtitle">Your impact so far</string>
+    <string name="stats_total_points">Total points</string>
+    <string name="stats_completed">Completed</string>
+    <string name="stats_active_days">Active days</string>
+    <string name="stats_current_streak">Current streak</string>
+    <string name="stats_completion_title">Overall completion</string>
+    <plurals name="stats_completion_body">
+        <item quantity="one">%1$d of %2$d challenge completed</item>
+        <item quantity="other">%1$d of %2$d challenges completed</item>
+    </plurals>
+    <string name="stats_categories">By category</string>
+    <string name="stats_category_progress">%1$d / %2$d</string>
+    <string name="stats_achievements">Achievements</string>
+    <string name="stats_motivation_zero">Start a challenge to make your first impact.</string>
+    <string name="stats_motivation_low">Every completed day counts.</string>
+    <string name="stats_motivation_mid">You are building real momentum.</string>
+    <string name="stats_motivation_high">Strong progress — keep it going!</string>
+    <string name="achievement_first_title">First step</string>
+    <string name="achievement_first_body">Complete your first challenge.</string>
+    <string name="achievement_points_title">100 points</string>
+    <string name="achievement_points_body">Collect 100 points.</string>
+    <string name="achievement_streak_title">Week warrior</string>
+    <string name="achievement_streak_body">Reach a 7-day streak.</string>
+    <string name="achievement_collector_title">Habit collector</string>
+    <string name="achievement_collector_body">Complete 10 challenges.</string>
+    <string name="achievement_locked">Locked</string>
+    <string name="achievement_unlocked">Unlocked</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_hello">Hi, %1$s</string>
+    <string name="profile_name_title">Your name</string>
+    <string name="profile_name_label">Name</string>
+    <string name="profile_name_edit">Edit</string>
+    <string name="profile_name_error_empty">Please enter a name.</string>
+    <string name="profile_name_error_long">Use at most 30 characters.</string>
+    <string name="profile_name_saved">Name saved</string>
+    <string name="profile_reminders_title">Daily reminder</string>
+    <string name="profile_reminders_body">A gentle nudge to keep your habits going.</string>
+    <string name="profile_reminders_time">Reminder time</string>
+    <string name="profile_reminders_enabled">Daily reminder enabled</string>
+    <string name="profile_reminders_disabled">Daily reminder disabled</string>
+    <string name="profile_reminders_denied">Notification permission is needed for reminders.</string>
+    <string name="profile_data_title">Your data</string>
+    <string name="profile_restore">Restore hidden challenges</string>
+    <string name="profile_restore_done">Hidden challenges restored</string>
+    <string name="profile_reset">Reset progress</string>
+    <string name="profile_reset_title">Reset all progress?</string>
+    <string name="profile_reset_body">All challenge progress and points will be cleared. Your custom challenges stay in the catalogue.</string>
+    <string name="profile_reset_confirm">Reset progress</string>
+    <string name="profile_reset_done">Progress reset</string>
+    <string name="profile_about_title">About</string>
+    <string name="profile_about_body">EcoHabits %1$s · Built with Kotlin, Jetpack Compose and Room.</string>
+    <string name="profile_about_legal">Data stays on this device. No account, no tracking.</string>
+
+    <!-- Custom challenge -->
+    <string name="custom_title">Create a challenge</string>
+    <string name="custom_intro">Design a habit that fits your goal. You can choose the duration on the next screen.</string>
+    <string name="custom_name_label">Challenge name</string>
+    <string name="custom_name_placeholder">e.g. Walk to the bakery</string>
+    <string name="custom_description_label">Description</string>
+    <string name="custom_description_placeholder">What exactly will you do?</string>
+    <string name="custom_category_label">Category</string>
+    <string name="custom_points_label">Points</string>
+    <string name="custom_points_hint">Choose between 10 and 50 points.</string>
+    <string name="custom_impact_hint">Estimated impact for this category: %1$s kg CO₂ per day.</string>
+    <string name="custom_create">Create challenge</string>
+    <string name="custom_name_error">Give your challenge a name.</string>
+    <string name="custom_description_error">Add a short description.</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">Daily reminder</string>
+    <string name="notification_channel_description">A daily nudge to keep your EcoHabits going.</string>
+    <string name="reminder_title">Time for your green habit 🌱</string>
+    <string name="reminder_body">A few minutes today keep your streak alive.</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_back">Back</string>
+    <string name="cd_abandon">Abandon challenge</string>
+</resources>
