@@ -97,13 +97,15 @@ app/src/main/java/com/ecohabits/
 Requires JDK 17, Android SDK 35 and a device/emulator running API 26+.
 
 ```bash
-git clone <your-fork-url>
-cd EcoHabits
+git clone https://github.com/Immortal9927/EcoHabits_uni_project.git
+cd EcoHabits_uni_project
 ./gradlew assembleDebug
 adb install app/build/outputs/apk/debug/app-debug.apk
 ```
 
 Or open the project in Android Studio and run the `app` configuration.
+If Studio's bundled JDK is newer than Gradle 8.10 supports, set the Gradle JDK
+to 17 or 21 under **Settings → Build, Execution, Deployment → Build Tools → Gradle**.
 `local.properties` is ignored by Git; Android Studio creates it automatically.
 For command-line builds, set `ANDROID_HOME` or add `sdk.dir` to `local.properties`.
 
